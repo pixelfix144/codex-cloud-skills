@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "codex-router",
+  "token": "a491ccfa2e40005e3d37ca7a83f2dd025450f90c83312fc78f36b9bfd07541c8",
+  "source": {
+    "packageVersion": "0.6.0",
+    "commit": "eb47686d2a7304232b3a74913eeec271ee19beb7"
+  }
+}

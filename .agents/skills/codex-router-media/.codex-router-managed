@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "codex-router-media",
+  "token": "5a8505087911df5dfdff38fb78156dad4378e9c5c558ef8127901067633f9f76",
+  "source": {
+    "packageVersion": "0.6.0",
+    "commit": "eb47686d2a7304232b3a74913eeec271ee19beb7"
+  }
+}

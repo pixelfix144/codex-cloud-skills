@@ -1,0 +1,3 @@
+[submodule ".agents/skills/video-use"]
+	path = .agents/skills/video-use
+	url = https://github.com/browser-use/video-use.git

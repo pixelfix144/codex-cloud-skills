@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "codex-in-app-browser",
+  "token": "14322a58b439979f43d4a58b6674c4f7ef8e3974c3f10f8b425f1d53e5c70803",
+  "source": {
+    "packageVersion": "0.6.0",
+    "commit": "eb47686d2a7304232b3a74913eeec271ee19beb7"
+  }
+}

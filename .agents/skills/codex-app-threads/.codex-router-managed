@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "codex-app-threads",
+  "token": "a7a693ae32d2710b86214b1b9a346009b1ca507b0e0c1089df029be7a46824b7",
+  "source": {
+    "packageVersion": "0.6.0",
+    "commit": "eb47686d2a7304232b3a74913eeec271ee19beb7"
+  }
+}

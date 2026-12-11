@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "name": "codex-computer-use",
+  "token": "78dd11dfd8591c2895ea520ff963c3aff350ee7fd878523e89c74380baf37fbb",
+  "source": {
+    "packageVersion": "0.6.0",
+    "commit": "eb47686d2a7304232b3a74913eeec271ee19beb7"
+  }
+}
